@@ -1,0 +1,3 @@
+Password vaildation problem statement This program demonstrates OOPs concept using java 8 features . In this password validation project each validation is implemented as a seperate class which referes to common interface , promoting polymorphism , encapsulation, abtraction. Also uses an custom exception class which throws specific exception message for failed rules .
+
+Password accepted if atleast three rules pass or if all pass except lenght validation. Password is Ok if at least three of the above conditions are true. Password is Ok if rule 1 fails which shorter than 8 char but other conditions pass. Each rule is independent and reusable.
